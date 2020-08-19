@@ -1,4 +1,3 @@
-# Parameters
 ### Command Usage:
 
 Use the command `!params` along with several possible filters. The command searches through the questions database for bonuses that meet the provided requirements and queues them up for your pk. Note that the bot will only tell you if the filter returns no results and not if you are giving it a nonexistent category or difficulty. This page contains documentation for each possible filter along with examples.
