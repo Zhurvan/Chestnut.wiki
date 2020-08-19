@@ -8,4 +8,4 @@ The bot uses the 11 categories that are available on QuizDB. The names for all b
 * Mythology: Mythology
 * Philosophy: Philosophy
 * Science: Science
-* Social Science: SS
+* Social Science: SOSC
