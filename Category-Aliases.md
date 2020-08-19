@@ -7,5 +7,7 @@ The bot uses the 11 categories that are available on QuizDB. The names for all b
 * Literature: Literature
 * Mythology: Mythology
 * Philosophy: Philosophy
+* Religion: Religion
 * Science: Science
 * Social Science: SOSC
+* Trash: Trash
