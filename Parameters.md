@@ -2,6 +2,8 @@
 
 Use the command `!params` along with several possible filters. The command searches through the questions database for bonuses that meet the provided requirements and queues them up for your pk. Note that the bot will only tell you if the filter returns no results and not if you are giving it a nonexistent category or difficulty. This page contains documentation for each possible filter along with examples.
 
+Please read [Category Aliases](https://github.com/Bubblebyb/pk-bot/wiki/Category-Aliases) and [Difficulty Aliases](https://github.com/Bubblebyb/pk-bot/wiki/Category-Aliases) to know what to use in the place of [CATEGORY] and [DIFFICULTY].
+
 * #### Select with both difficulty and category:
     * `!params [CATEGORY] [DIFFICULTY]` 
     * `!params ce 1`
@@ -20,7 +22,7 @@ Use the command `!params` along with several possible filters. The command searc
 * #### Select more bonuses with another filter
     * `!params add [CATEGORY] [DIFFICULTY]`
     * `!params add science 5`
-    * This will add all Science bonuses that are at High School Nationals level to your already selected bonuses.
+    * This will add all Science bonuses that are at National High School difficulty to your already selected bonuses.
 
 * #### Select all:
     * `!params all`
