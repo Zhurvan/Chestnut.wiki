@@ -22,7 +22,7 @@ Please read [Category Aliases](https://github.com/Bubblebyb/pk-bot/wiki/Category
 * #### Select more bonuses with another filter
     * `!params add [CATEGORY] [DIFFICULTY]`
     * `!params add science 5`
-    * This will add all Science bonuses that are at National High School difficulty to your already selected bonuses.
+        * This will add all Science bonuses that are at National High School difficulty to your already selected bonuses.
 
 * #### Select all:
     * `!params all`
