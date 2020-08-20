@@ -24,11 +24,7 @@ Please read [Category Aliases](https://github.com/Bubblebyb/pk-bot/wiki/Category
     * `!params add science 5`
         * This will add all Science bonuses that are at National High School difficulty to your already selected bonuses.
 
-* #### Select all:
-    * `!params all`
-        * This will select all bonuses.
-
-* #### Reset the selection:
+* #### Reset the selection to blank:
     * `!params reset`
         * This will reset the current selection.
 
