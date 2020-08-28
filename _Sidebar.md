@@ -2,4 +2,5 @@
     * [!help](https://github.com/Bubblebyb/pk-bot/wiki/Help)
     * [!params](https://github.com/Bubblebyb/pk-bot/wiki/Parameters)
     * [!pk](https://github.com/Bubblebyb/pk-bot/wiki/pk)
+    * [!skip](https://github.com/Bubblebyb/pk-bot/wiki/Skip)
     * [!end](https://github.com/Bubblebyb/pk-bot/wiki/End)
