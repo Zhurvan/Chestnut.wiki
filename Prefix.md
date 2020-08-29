@@ -9,5 +9,6 @@
     * `+prefix [NEW_PREFIX]`
     * `+prefix !`
         * This will change the prefix from `+` to `!`
+        * Only members with administrator permissions will be able to change the prefix
 
 
