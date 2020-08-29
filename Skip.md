@@ -1,4 +1,4 @@
 ### Command Usage:
-`!skip`
+`+skip`
 
 Skips to the next question during a pk.
